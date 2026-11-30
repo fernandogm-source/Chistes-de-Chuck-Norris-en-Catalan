@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-900 text-slate-100 min-h-screen;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #facc15;
+}
+
+.swiper-slide {
+  transition: opacity 0.3s, transform 0.3s;
+  opacity: 0.4;
+  transform: scale(0.9);
+}
+
+.swiper-slide-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.swiper-pagination-bullet-active {
+  background: #facc15;
+}
